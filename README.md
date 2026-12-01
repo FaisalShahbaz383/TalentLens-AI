@@ -3,9 +3,17 @@
 [![MERN Stack](https://img.shields.io/badge/Stack-MERN%20%2B%20Vite%20%2B%20Tailwind-6366f1.svg)](https://github.com)
 [![Google Gemini](https://img.shields.io/badge/LLM-Gemini%203%20Flash%20Preview-4f46e5.svg)](https://ai.google.dev/)
 [![Embeddings](https://img.shields.io/badge/Vector-gemini--embedding--001-3b82f6.svg)](https://ai.google.dev/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](LICENSE)
+[![License: Educational Use](https://img.shields.io/badge/License-Educational%20%26%20Informational%20Use-emerald.svg)](LICENSE)
 
 **TalentLens AI** is a production-grade, full-stack B2B SaaS web application designed for candidates and technical recruiters. It replaces legacy keyword-stuffing ATS systems with a **Dual-Engine Hybrid AI Evaluation Architecture** combining **Vector Embeddings (`gemini-embedding-001`)** and **Structured LLM Reasoning (`gemini-3-flash-preview`)**.
+
+---
+
+## Live Deployment
+
+- **Live Frontend (Vercel):** `https://talent-lens-ai-wine.vercel.app`
+- **Live Backend API (Render):** `https://talentlens-ai-opcu.onrender.com`
+- **GitHub Repository:** `https://github.com/FaisalShahbaz383/<your-repo-name>`
 
 ---
 
@@ -55,7 +63,7 @@ TalentLens AI/
 │   ├── config/
 │   │   └── db.js                  # Mongoose MongoDB connection
 │   ├── controllers/
-│   │   ├── authController.js      # Register, Login, Demo Seeding, Me
+│   │   ├── authController.js      # Register, Login, Profile (Me)
 │   │   ├── jobController.js       # CRUD Jobs & Ranked Candidate Leaderboard
 │   │   └── analysisController.js  # PDF Text Extract + AI Matching + Submissions
 │   ├── middleware/
@@ -221,7 +229,7 @@ The `frontend/` directory includes `vercel.json` configured with SPA routing rew
   ]
 }
 ```
-Set `VITE_API_URL` to your production backend URL (e.g., `https://api.talentlens.ai/api`).
+Set `VITE_API_URL` to your production backend URL (e.g., `https://talentlens-ai-opcu.onrender.com/api`).
 
 ### Backend (Render / Railway / Fly.io / DigitalOcean)
 Set environment variables:
@@ -235,4 +243,4 @@ Set environment variables:
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+Copyright (c) 2026 Muhammad Faisal Shahbaz. This repository is provided for educational, portfolio evaluation, and informational purposes only. See the [LICENSE](LICENSE) file for full terms.
