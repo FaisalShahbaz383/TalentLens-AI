@@ -13,7 +13,7 @@
 
 - **Live Frontend (Vercel):** `https://talent-lens-ai-wine.vercel.app`
 - **Live Backend API (Render):** `https://talentlens-ai-opcu.onrender.com`
-- **GitHub Repository:** `https://github.com/FaisalShahbaz383/<your-repo-name>`
+- **GitHub Repository:** `https://github.com/FaisalShahbaz383/TalentLens-AI.git`
 
 ---
 
